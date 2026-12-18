@@ -1,4 +1,4 @@
-# EX 1: OpenPLC Installation, Project Creation and I/O Mapping
+# OpenPLC Installation, Project Creation and I/O Mapping
 
 ## Aim
 To install and explore OpenPLC, create a basic IEC 61131-3 project and verify digital input/output mapping.
